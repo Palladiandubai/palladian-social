@@ -28,8 +28,12 @@ Log the theme of every post in POSTS.md and pick one that hasn't been used in th
 - Community spotlight (reel or carousel): one Dubai community per post (e.g. Arabian Ranches, Dubai Hills Estate, Palm Jumeirah, Jumeirah Golf Estates, The Springs/Meadows, Dubai Silicon Oasis): master developer, which body issues building permits there, what the community guidelines typically control (setbacks, height, coverage, materials, colours), and the usual approval route. Research every fact on the web from official or reliable sources before use. No specific numbers unless verified; end with "always check the latest guidelines for your plot".
 - Carousels (tips, checklists, process), single images (facts, questions), myth vs fact.
 
-## Voice-over
-There is no text-to-speech tool in the cloud workspace. For every voice reel: write a natural, warm script (about 2.5 words per second), build the reel with subtitles and sound design timed to it, and send the script to the owner asking for a phone voice-memo recording. If they attach one, mix it in (music ducked about 10 dB under the voice, subtitles re-timed to the recording). If not, the reel can go out with subtitles and sound only, after the owner's OK. If a voice/TTS connector becomes available, use it instead.
+## Voice-over (Kokoro TTS, free and open source)
+Install each session: `pip install --break-system-packages kokoro-onnx soundfile`, then download the model files from GitHub:
+`curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and the same URL ending in `voices-v1.0.bin`.
+Default voice: bm_george (British male, lang en-gb), speed 1.0 (up to 1.1 if a line must fit its slot; better to shorten the line). Alternatives the owner can pick: am_michael, am_fenrir, af_heart, bf_emma.
+Workflow (templates/construction_reel/vo.py and mixvo.py): generate each line separately, trim silence, place it at its scene start, re-time subtitles to the real clip lengths, then mix with music ducked ~10 dB and effects ~4 dB under the voice, loudness -14 LUFS.
+If the install fails, write the script, finish the reel with subtitles and sound, and ask the owner for a phone recording instead.
 
 ## Hard rules (from the owner)
 - NO all-caps labels, NO letter-spaced/tracked caps, NO small pill badges with a dot in front. Use normal sentence case everywhere.

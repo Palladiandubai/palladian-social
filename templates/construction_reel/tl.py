@@ -1,16 +1,36 @@
 HOOK=4.5; SD=3.4; NST=8
 STAGES=["Excavation","Footings","Columns and beams","Slabs","Blockwork","MEP services","Plaster and finishes","Handover"]
-STARTS=[HOOK+i*SD for i in range(NST)]; CTA=HOOK+NST*SD; DUR=CTA+3.6
-VO=[(0.3,4.2,"This is how a villa extension is built, step by step."),
- (STARTS[0]+0.25,STARTS[0]+3.0,"First, we excavate and level the ground."),
- (STARTS[1]+0.25,STARTS[1]+3.1,"Reinforced concrete footings carry the load."),
- (STARTS[2]+0.25,STARTS[2]+3.1,"Columns and beams form the structural frame."),
- (STARTS[3]+0.25,STARTS[3]+3.1,"Slabs are poured and left to cure."),
- (STARTS[4]+0.25,STARTS[4]+3.2,"Blockwork builds the walls, leaving openings for windows."),
- (STARTS[5]+0.25,STARTS[5]+3.2,"Plumbing, drainage and power go in before closing up."),
- (STARTS[6]+0.25,STARTS[6]+3.1,"Then plaster, render, glazing and finishes."),
- (STARTS[7]+0.25,STARTS[7]+3.2,"Snagged, checked and handed over, ready to live in."),
- (CTA+0.25,CTA+3.2,"Planning an extension? Save this and follow Palladian.")]
+STARTS=[HOOK+i*SD for i in range(NST)]; CTA=HOOK+NST*SD; DUR=CTA+4.2
+VO=[[0.3,
+3.918,
+"This is how a villa extension is built, step by step."],
+[4.75,
+7.405,
+"First, we excavate and level the ground."],
+[8.15,
+11.098,
+"Reinforced concrete footings carry the load."],
+[11.55,
+14.601,
+"Columns and beams form the structural frame."],
+[14.95,
+17.248,
+"Slabs are poured and left to cure."],
+[18.35,
+21.536,
+"Blockwork walls go up, with openings for windows."],
+[21.75,
+24.76,
+"Plumbing, drainage and power go in before closing up."],
+[25.15,
+28.233,
+"Then plaster, render, glazing and finishes."],
+[28.55,
+31.629,
+"Snagged, checked and handed over, ready to live in."],
+[31.95,
+35.288,
+"Planning an extension? Save this and follow Palladian."]]
 def chunks():
     out=[]
     for a,b,line in VO:

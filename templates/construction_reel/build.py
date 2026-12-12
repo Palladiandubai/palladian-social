@@ -153,7 +153,7 @@ function R(t){
  // cta
  const cp=seg(t,CTA+.3,.6);$('#cta').style.opacity=C(cp*3);$('#cta').style.transform=`scale(${eb(cp)})`;
  if(t>=CTA){$('#hook').innerHTML='<small>Your project</small>Planning an <em>extension?</em>';const q=eo(seg(t,CTA+.1,.6));$('#hook').style.opacity=q;$('#hook').style.transform=`translateY(${(1-q)*40}px)`}
- $('#s').style.filter=`brightness(${1-eo(seg(t,CTA+3.1,.5))})`;
+ $('#s').style.filter=`brightness(${1-eo(seg(t,CTA+3.7,.5))})`;
  // subtitles
  let cur=null;for(let i=0;i<SUB.length;i++){const c=SUB[i],a=c[0][1]-.08,e=(i+1<SUB.length&&SUB[i+1][0][1]-c[c.length-1][2]<.6)?SUB[i+1][0][1]-.08:c[c.length-1][2]+.35;if(t>=a&&t<e){cur=c;break}}
  const sb=$('#subin');if(!cur)sb.style.opacity=0;else{sb.innerHTML=cur.map(([w,a,e])=>`<span style="color:${t>=a?(t<e+.05?'#6ee87a':'#fff'):'rgba(255,255,255,.45)'}">${w}</span>`).join('');const ap=eo(seg(t,cur[0][1]-.08,.18));sb.style.opacity=ap;sb.style.transform=`translateY(${(1-ap)*14}px)`}
