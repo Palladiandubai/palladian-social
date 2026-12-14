@@ -35,6 +35,15 @@ Default voice: bm_george (British male, lang en-gb), speed 1.0 (up to 1.1 if a l
 Workflow (templates/construction_reel/vo.py and mixvo.py): generate each line separately, trim silence, place it at its scene start, re-time subtitles to the real clip lengths, then mix with music ducked ~10 dB and effects ~4 dB under the voice, loudness -14 LUFS.
 If the install fails, write the script, finish the reel with subtitles and sound, and ask the owner for a phone recording instead.
 
+## No-repeat rules (owner's instruction: approved content must not repeat)
+- Before planning, read POSTS.md in full, including the "Messages now OVERUSED" list.
+- A key message (tip, warning, argument) may not appear again within 6 weeks of its last use, in any post, slide, voice-over or caption, and never if it is on the overused list.
+- No two posts in the same 4 weeks may share the same structure and angle (e.g. two numbered "stages" lists, two "mistakes" lists, two myth-vs-fact).
+- Rotate the engagement prompt type; never use the same type twice in one week or two weeks running (types: comment a number, either/or question, tag a friend, share your experience, guess/quiz, poll-style emoji vote, save/send).
+- Every new post must teach something the account has not said before.
+- In the approval message to the owner, include a short "Repeat check" line per post saying which earlier posts are closest and why this one is different.
+- After scheduling, log each post's key messages and prompt type in POSTS.md, and move any message used 3+ times to the overused list.
+
 ## Hard rules (from the owner)
 - NO all-caps labels, NO letter-spaced/tracked caps, NO small pill badges with a dot in front. Use normal sentence case everywhere.
 - Nothing that looks generic or templated. It must look premium and designed.
