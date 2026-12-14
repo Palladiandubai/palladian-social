@@ -1,5 +1,7 @@
 # Post log
 
+Schedule from 2026-12-14: twice weekly, Tuesday and Thursday 8:30 PM Dubai time.
+
 Every post: date, format and theme, topic, the KEY MESSAGES it used, and the engagement prompt type.
 Before planning new posts, read this whole file. See "No-repeat rules" in brand/STYLE.md.
 
@@ -9,9 +11,9 @@ Before planning new posts, read this whole file. See "No-repeat rules" in brand/
 | 2026-12-07 | Single image, Night glass | 7 questions to ask a contractor | itemised BOQ; who handles approvals/NOCs; staged payments; variations; site contact; warranty; similar projects | add your own question |
 | 2026-12-09 | Reel 17 s, Night glass | 3 renovation myths | lowest quote / itemised quotes; approvals before work; finalise design before site | comment 1, 2 or 3 |
 | 2026-12-11 | Carousel 8, Night glass | Idea to handover in 6 stages | brief and site visit; design sign-off; BOQ and fixed scope; approvals; managed build; snagging and handover | comment the number |
-| 2026-12-14 | Carousel 7, premium 3D renders (v2; concrete version moved to Buffer drafts) | 5 jobs before summer | roof waterproofing; render cracks and sun-rated paint; window/door sealant; AC service; shade and outdoor living | which job are you putting off |
-| 2026-12-16 | Reel 34 s, realistic 3D + voice | Villa going up, empty plot to keys | the physical build on site (excavation, steel, concrete, blockwork, scaffold, render, glazing) | either/or: build new or extend |
-| 2026-12-18 | Carousel 5, premium 3D renders incl. interior (v2; flat version moved to Buffer drafts) | Fit-out vs renovation vs extension | definitions with everyday examples of each | tag a friend |
+| 2026-12-15 (moved from 14th) | Carousel 7, premium 3D renders (v2; concrete version moved to Buffer drafts) | 5 jobs before summer | roof waterproofing; render cracks and sun-rated paint; window/door sealant; AC service; shade and outdoor living | which job are you putting off |
+| 2026-12-16 | ON HOLD in Buffer drafts: owner disliked the 3D reel (too computer-made, boring story, voice/sound) | Villa going up, empty plot to keys | the physical build on site (excavation, steel, concrete, blockwork, scaffold, render, glazing) | either/or: build new or extend |
+| 2026-12-17 (moved from 18th) | Carousel 5, premium 3D renders incl. interior (v2; flat version moved to Buffer drafts) | Fit-out vs renovation vs extension | definitions with everyday examples of each | tag a friend |
 
 ## Messages now OVERUSED (do not use again before 2027-01-31)
 - Compare itemised quotes / BOQ / don't pick the cheapest quote (used 4 times)
