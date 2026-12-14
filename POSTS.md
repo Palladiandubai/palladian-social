@@ -11,7 +11,7 @@ Before planning new posts, read this whole file. See "No-repeat rules" in brand/
 | 2026-12-11 | Carousel 8, Night glass | Idea to handover in 6 stages | brief and site visit; design sign-off; BOQ and fixed scope; approvals; managed build; snagging and handover | comment the number |
 | 2026-12-14 | Carousel 7, premium 3D renders (v2; concrete version moved to Buffer drafts) | 5 jobs before summer | roof waterproofing; render cracks and sun-rated paint; window/door sealant; AC service; shade and outdoor living | which job are you putting off |
 | 2026-12-16 | Reel 34 s, realistic 3D + voice | Villa going up, empty plot to keys | the physical build on site (excavation, steel, concrete, blockwork, scaffold, render, glazing) | either/or: build new or extend |
-| 2026-12-18 | Single image, Bold colour block | Fit-out vs renovation vs extension | definitions with everyday examples of each | tag a friend |
+| 2026-12-18 | Carousel 5, premium 3D renders incl. interior (v2; flat version moved to Buffer drafts) | Fit-out vs renovation vs extension | definitions with everyday examples of each | tag a friend |
 
 ## Messages now OVERUSED (do not use again before 2027-01-31)
 - Compare itemised quotes / BOQ / don't pick the cheapest quote (used 4 times)

@@ -40,14 +40,14 @@ import './villa.js';
 const $=q=>document.querySelector(q);
 window.RENDER=function(s){
   const pts=window.SHOT(s), u=s.ui;
-  $('#cnt').innerHTML=`<b>${String(u.n).padStart(2,'0')}</b> / 07`;
+  $('#cnt').innerHTML=`<b>${String(u.n).padStart(2,'0')}</b> / ${String(u.tot||7).padStart(2,'0')}`;
   $('#kick').textContent=u.kick||''; $('#kick').style.display=u.kick?'block':'none';
   $('#ttl').innerHTML=u.title; $('#ttl').style.fontSize=(u.size||80)+'px';
   $('#body').innerHTML=u.body||''; $('#body').style.display=u.body?'block':'none';
-  $('#why').innerHTML=u.why?`<b>Why now</b><span>${u.why}</span>`:''; $('#why').style.display=u.why?'flex':'none';
+  $('#why').innerHTML=u.why?`<b>${u.whyLabel||'Why now'}</b><span>${u.why}</span>`:''; $('#why').style.display=u.why?'flex':'none';
   $('#extra').innerHTML=u.extra||'';
   $('#swipe').style.display=u.swipe?'flex':'none'; $('#hand').style.display=u.swipe?'none':'block'; $('#blk').style.right=u.swipe?'60px':'60px';
-  $('#dots').innerHTML=[...Array(7)].map((_,i)=>`<i class="${i+1===u.n?'on':''}"></i>`).join('');
+  $('#dots').innerHTML=[...Array(u.tot||7)].map((_,i)=>`<i class="${i+1===u.n?'on':''}"></i>`).join('');
   const C=$('#cos'); C.innerHTML='';
   (u.labels||[]).forEach((l,i)=>{const [x,y]=pts[i],[dx,dy]=l.off; const lx=x+dx, ly=y+dy;
     const len=Math.hypot(dx,dy), ang=Math.atan2(dy,dx)*180/Math.PI;

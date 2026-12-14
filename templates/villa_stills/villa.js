@@ -122,10 +122,11 @@ function glazing(x, y, z, w, h, axis = 'x', par = scene, mullions = 1) {
   box(ft, h, .1, M.frame, -w / 2 + ft / 2, 0, 0, g); box(ft, h, .1, M.frame, w / 2 - ft / 2, 0, 0, g);
   for (let k = 1; k <= mullions; k++) box(ft, h, .1, M.frame, -w / 2 + k * w / (mullions + 1), 0, 0, g);
   const gl = new THREE.Mesh(new THREE.PlaneGeometry(w - .1, h - .1), M.glass); gl.position.z = .02; g.add(gl);
-  const back = new THREE.Mesh(new THREE.PlaneGeometry(w, h), M.interior); back.position.z = -.6; g.add(back);
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(w, h), M.interior); back.position.z = -.6; g.add(back); BACKS.push(back);
   return g;
 }
 
+const BACKS = [];
 // ---------- sky + env ----------
 const skyU = { top: { value: new THREE.Color() }, hor: { value: new THREE.Color() }, sunDir: { value: new THREE.Vector3(0, 1, 0) }, sunCol: { value: new THREE.Color() }, glow: { value: 1 } };
 const skyMat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: skyU,
@@ -264,6 +265,88 @@ const bokeh = new BokehPass(scene, camera, { focus: 10, aperture: .0002, maxblur
 const bloom = new UnrealBloomPass(new THREE.Vector2(W * PR, H * PR), .25, .5, .92); composer.addPass(bloom);
 composer.addPass(new OutputPass());
 
+
+// ---------- interior (ground floor) ----------
+const T2 = {
+  tile: tex(1024, (g, s) => { noise(g, s, '#d9d6d0', 8, 40, .03); g.strokeStyle = 'rgba(140,135,128,.55)'; g.lineWidth = 2;
+    for (let x = 0; x <= s; x += 512) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, s); g.stroke(); } for (let y = 0; y <= s; y += 256) { g.beginPath(); g.moveTo(0, y); g.lineTo(s, y); g.stroke(); }
+    for (let i = 0; i < 40; i++) { g.strokeStyle = `rgba(160,155,148,${.1 + rnd() * .15})`; g.lineWidth = 1 + rnd() * 2; g.beginPath(); let x = rnd() * s, y = rnd() * s; g.moveTo(x, y); for (let k = 0; k < 8; k++) { x += (rnd() - .3) * 60; y += (rnd() - .5) * 40; g.lineTo(x, y); } g.stroke(); } }, 5),
+  screed: tex(1024, (g, s) => noise(g, s, '#a9a59e', 20, 200, .08), 4),
+  rug: tex(512, (g, s) => { noise(g, s, '#cbbba3', 16); g.strokeStyle = 'rgba(90,75,55,.35)'; g.lineWidth = 6; g.strokeRect(24, 24, s - 48, s - 48); }, 1),
+};
+const MI = {
+  tile: new THREE.MeshStandardMaterial({ map: T2.tile, roughness: .25, metalness: 0 }),
+  screed: new THREE.MeshStandardMaterial({ map: T2.screed, roughness: .95 }),
+  gyp: new THREE.MeshStandardMaterial({ color: 0xf6f4f0, roughness: .95 }),
+  cove: new THREE.MeshStandardMaterial({ color: 0xfff1da, emissive: 0xffd7a0, emissiveIntensity: 2.2 }),
+  dl: new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff0d8, emissiveIntensity: 3 }),
+  sofa: new THREE.MeshStandardMaterial({ color: 0xbdb3a4, roughness: .95 }),
+  rug: new THREE.MeshStandardMaterial({ map: T2.rug, roughness: 1 }),
+  marble: new THREE.MeshStandardMaterial({ color: 0xece9e4, roughness: .15 }),
+  black: new THREE.MeshStandardMaterial({ color: 0x1c1d1f, roughness: .4, metalness: .3 }),
+  brass: new THREE.MeshStandardMaterial({ color: 0xc9a86a, roughness: .3, metalness: .9 }),
+  steel: new THREE.MeshStandardMaterial({ color: 0x2f3438, roughness: .5, metalness: .7 }),
+  prop: new THREE.MeshStandardMaterial({ color: 0xd88a2b, roughness: .5, metalness: .6 }),
+  sheet: new THREE.MeshStandardMaterial({ color: 0xe8e4dc, roughness: 1, side: THREE.DoubleSide }),
+  block: new THREE.MeshStandardMaterial({ color: 0xbdb9b2, roughness: .95 }),
+  pipeG: new THREE.MeshStandardMaterial({ color: 0x2f8f3a, roughness: .5 }),
+  pipeB: new THREE.MeshStandardMaterial({ color: 0x1f6fb0, roughness: .5 }),
+  bag: new THREE.MeshStandardMaterial({ color: 0xd9cfbd, roughness: 1 }),
+  annex: new THREE.MeshPhysicalMaterial({ color: 0x26bc33, transparent: true, opacity: .32, roughness: .2, emissive: 0x26bc33, emissiveIntensity: .35, depthWrite: false }),
+};
+const FIT = new THREE.Group(), RENO = new THREE.Group(), ANNEX = new THREE.Group(); scene.add(FIT, RENO, ANNEX);
+function ib(w, h, d, m, x, y, z, par, r = 0) { return box(w, h, d, m, x, y, z, par, r); }
+// shared: floor
+const tfloor = new THREE.Mesh(new THREE.PlaneGeometry(13.6, 9.6).rotateX(-Math.PI / 2), MI.tile); tfloor.position.set(0, .36, 0); tfloor.receiveShadow = true; FIT.add(tfloor);
+// fit-out ceiling: dropped panel with cove
+ib(13.6, .06, 9.6, MI.gyp, 0, 3.32, 0, FIT); ib(9.4, .18, 6.0, MI.gyp, -.6, 3.18, -.6, FIT);
+[[-.6, -3.65, 9.6, .04], [-5.35, -.6, .04, 6.2]].forEach(([x, z, w, d]) => ib(w, .03, d, MI.cove, x, 3.25, z, FIT));
+for (let i = 0; i < 4; i++) for (let j = 0; j < 2; j++) { const c = new THREE.Mesh(new THREE.CircleGeometry(.06, 16).rotateX(Math.PI / 2), MI.dl); c.position.set(-4.6 + i * 2.6, 3.085, -2.4 + j * 3.6); FIT.add(c); }
+// joinery feature wall (back wall z=-4.85)
+for (let i = 0; i < 46; i++) ib(.05, 2.9, .06, M.wood, -5.6 + i * .12, 1.82, -4.78, FIT);
+ib(2.6, 1.5, .08, MI.black, -2.8, 1.75, -4.7, FIT); // TV
+ib(4.2, .45, .5, M.wood, -2.8, .6, -4.55, FIT); // console
+// sofa, rug, table, plant, pendant + dining
+const rug = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 3.0).rotateX(-Math.PI / 2), MI.rug); rug.position.set(-2.8, .37, -1.5); rug.receiveShadow = true; FIT.add(rug);
+ib(3.4, .42, 1.0, MI.sofa, -2.8, .6, .2, FIT, .1); ib(3.4, .6, .25, MI.sofa, -2.8, .95, .62, FIT, .1); ib(.3, .55, 1.0, MI.sofa, -4.35, .75, .2, FIT, .1); ib(.3, .55, 1.0, MI.sofa, -1.25, .75, .2, FIT, .1);
+ib(1.4, .06, .8, MI.marble, -2.8, .78, -1.6, FIT, .02); ib(.06, .4, .06, MI.brass, -2.2, .56, -1.6, FIT); ib(.06, .4, .06, MI.brass, -3.4, .56, -1.6, FIT);
+ib(2.4, .06, 1.1, M.wood, 3.4, 1.12, -2.2, FIT, .02); ib(.1, .74, .1, MI.black, 2.4, .73, -2.2, FIT); ib(.1, .74, .1, MI.black, 4.4, .73, -2.2, FIT);
+for (let k = 0; k < 4; k++) ib(.45, .45, .45, MI.sofa, 2.6 + (k % 2) * 1.6, .62, -2.2 + (k < 2 ? -.85 : .85), FIT, .06);
+for (let k = 0; k < 3; k++) { const p = new THREE.Mesh(new THREE.SphereGeometry(.17, 24, 16), MI.cove); p.position.set(2.8 + k * .6, 2.3, -2.2); FIT.add(p); ib(.01, .8, .01, MI.black, 2.8 + k * .6, 2.75, -2.2, FIT); }
+const plant = new THREE.Mesh(new THREE.IcosahedronGeometry(.55, 2), M.plant); plant.position.set(-6.0, 1.2, -3.8); FIT.add(plant); ib(.6, .7, .6, M.planter, -6.0, .7, -3.8, FIT, .05);
+const fitLight = new THREE.PointLight(0xffd6a0, 6, 12, 1.5); fitLight.position.set(-1, 2.9, -1); FIT.add(fitLight);
+// ---------- renovation ----------
+const sf = new THREE.Mesh(new THREE.PlaneGeometry(13.6, 9.6).rotateX(-Math.PI / 2), MI.screed); sf.position.set(0, .36, 0); sf.receiveShadow = true; RENO.add(sf);
+// partition wall x=0 from z=-4.85..4.0 with 3.2 m opening z -2.6..0.6
+ib(.2, 2.95, 2.2, M.render, .6, 1.84, -3.75, RENO); ib(.2, 2.95, 3.2, M.render, .6, 1.84, 2.25, RENO); ib(.2, .55, 3.4, M.render, .6, 3.0, -1.0, RENO);
+// exposed blockwork at opening edges
+for (let y = 0; y < 12; y++) { ib(.22, .19, .38, MI.block, .6, .46 + y * .2, -2.48, RENO); ib(.22, .19, .38, MI.block, .6, .46 + y * .2, .48, RENO); }
+// steel beam (I-section) across opening
+ib(.22, .03, 3.8, MI.steel, .6, 2.74, -1.0, RENO); ib(.22, .03, 3.8, MI.steel, .6, 2.46, -1.0, RENO); ib(.03, .26, 3.8, MI.steel, .6, 2.6, -1.0, RENO);
+// props
+[-2.1, -1.0, .1].forEach(z => { ib(.08, 2.06, .08, MI.prop, 1.3, 1.4, z, RENO); ib(.08, 2.06, .08, MI.prop, -.1, 1.4, z, RENO); ib(1.5, .12, .14, MI.prop, .6, 2.42, z, RENO); ib(.3, .04, .3, MI.prop, 1.3, .38, z, RENO); ib(.3, .04, .3, MI.prop, -.1, .38, z, RENO); });
+
+// dust sheet, bags, pipes in chase, ladder
+const sheet = new THREE.Mesh(new THREE.PlaneGeometry(4, 3, 20, 15), MI.sheet); { const p = sheet.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 3) * .04 + Math.cos(p.getY(i) * 4) * .03); sheet.geometry.computeVertexNormals(); }
+sheet.rotation.x = -Math.PI / 2; sheet.position.set(-3.5, .4, -2.5); sheet.receiveShadow = true; RENO.add(sheet);
+for (let k = 0; k < 5; k++) ib(.5, .14, .38, MI.bag, 3.6 + (k % 3) * .52, .44 + Math.floor(k / 3) * .14, -3.9, RENO, .05);
+function pipe(x1, y1, z1, x2, y2, z2, m, r = .03) { const a = new THREE.Vector3(x1, y1, z1), b = new THREE.Vector3(x2, y2, z2), d = b.clone().sub(a); const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, d.length(), 12), m); c.position.copy(a).add(b).multiplyScalar(.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); c.castShadow = true; RENO.add(c); }
+pipe(-5.0, .5, -4.75, -5.0, 2.9, -4.75, MI.pipeB); pipe(-5.0, 2.9, -4.75, -1.0, 2.9, -4.75, MI.pipeB); pipe(-4.6, .45, -4.72, -4.6, 2.6, -4.72, MI.pipeG, .05); pipe(-4.6, .45, -4.72, -.5, .45, -4.72, MI.pipeG, .05);
+ib(.5, 2.9, .08, M.render, -4.8, 1.85, -4.7, RENO); // chase cut highlight placeholder (hidden behind pipes)
+const ladder = new THREE.Group(); ladder.position.set(-1.6, .36, -1.8); ladder.rotation.y = .5; RENO.add(ladder);
+[[-.25, 0], [.25, 0]].forEach(([x]) => { const r = ib(.05, 2.2, .05, M.ac, x, 1.05, 0, ladder); r.rotation.x = .18; }); for (let k = 0; k < 6; k++) ib(.5, .03, .06, M.ac, 0, .3 + k * .33, -.05 - k * .055, ladder);
+const renoLight = new THREE.PointLight(0xfff3e0, 12, 14, 1.4); renoLight.position.set(2.5, 2.8, 1.5); const rl2 = new THREE.PointLight(0xfff3e0, 8, 12, 1.4); rl2.position.set(-3, 2.8, -2.5); RENO.add(rl2); RENO.add(renoLight);
+// ---------- extension annex ----------
+const ax = new THREE.Mesh(new THREE.BoxGeometry(4.6, 3.3, 7), MI.annex); ax.position.set(9.6, 1.65 + .05, -1.2); ANNEX.add(ax);
+const edges = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(4.6, 3.3, 7)), new THREE.LineBasicMaterial({ color: 0x8ff09a })); edges.position.copy(ax.position); ANNEX.add(edges);
+const fl = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 7).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x26bc33, transparent: true, opacity: .25, depthWrite: false })); fl.position.set(9.6, .06, -1.2); ANNEX.add(fl);
+function setMode(mode) {
+  const inside = mode === 'fit' || mode === 'reno';
+  FIT.visible = mode === 'fit'; RENO.visible = mode === 'reno'; ANNEX.visible = mode === 'annex';
+  BACKS.forEach(b => b.visible = !inside);
+  if (inside) { M.glass.opacity = .12; } else { M.glass.opacity = .55; }
+}
+
 function setLight(o) {
   const el = o.el, az = o.az; const d = new THREE.Vector3(Math.cos(el) * Math.sin(az), Math.sin(el), Math.cos(el) * Math.cos(az));
   sun.position.copy(d).multiplyScalar(70); sun.target.position.set(0, 0, 0); sun.color.set(o.sunCol); sun.intensity = o.sunI;
@@ -281,7 +364,7 @@ const LIGHTS = {
   dusk: { el: .03, az: -1.25, sunCol: '#ff9a63', sunI: 1.4, hemi: .12, top: '#2b3a6b', hor: '#e79a7a', exp: 1.15, env: .45, night: 1, glow: 1.2 },
 };
 window.SHOT = function (s) {
-  setLight(LIGHTS[s.light]); camera.fov = s.fov || 40; camera.position.set(...s.pos); camera.lookAt(...s.tgt); camera.updateProjectionMatrix();
+  setMode(s.mode || 'ext'); setLight(LIGHTS[s.light]); camera.fov = s.fov || 40; camera.position.set(...s.pos); camera.lookAt(...s.tgt); camera.updateProjectionMatrix();
   bokeh.enabled = !!s.dof; if (s.dof) { bokeh.uniforms.focus.value = s.dof[0]; bokeh.uniforms.aperture.value = s.dof[1]; bokeh.uniforms.maxblur.value = s.dof[2] || .008; }
   composer.render();
   // project callout points
