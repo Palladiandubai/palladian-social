@@ -1,0 +1,311 @@
+{
+ "slide_01": {
+  "light": "golden",
+  "pos": [
+   13.4,
+   1.45,
+   16.3
+  ],
+  "tgt": [
+   -0.6,
+   3.8,
+   2
+  ],
+  "fov": 46,
+  "ui": {
+   "n": 1,
+   "kick": "Your villa, before summer",
+   "title": "Get your villa <em>summer-ready</em>",
+   "size": 92,
+   "body": "5 jobs to do now, while Dubai is cool enough to work outside.",
+   "swipe": true
+  }
+ },
+ "slide_02": {
+  "light": "midday",
+  "pos": [
+   -12,
+   17.5,
+   11.5
+  ],
+  "tgt": [
+   -0.5,
+   5.2,
+   -0.3
+  ],
+  "fov": 38,
+  "pts": [
+   [
+    4.6,
+    7.53,
+    -4.0
+   ],
+   [
+    -1.5,
+    7.52,
+    1.2
+   ]
+  ],
+  "ui": {
+   "n": 2,
+   "kick": "Job 1 of 5",
+   "title": "Check the roof waterproofing",
+   "size": 76,
+   "body": "Look over the membrane, clear the roof drains and check the parapet joints. Small splits are quick to fix now.",
+   "why": "Find leaks before they find your ceilings.",
+   "labels": [
+    {
+     "text": "Roof drain",
+     "off": [
+      -60,
+      110
+     ]
+    },
+    {
+     "text": "Waterproofing membrane",
+     "off": [
+      60,
+      -150
+     ]
+    }
+   ]
+  }
+ },
+ "slide_03": {
+  "light": "midday",
+  "pos": [
+   11.8,
+   2.0,
+   6.4
+  ],
+  "tgt": [
+   7.1,
+   2.0,
+   2.6
+  ],
+  "fov": 40,
+  "dof": [
+   6.0,
+   0.00025,
+   0.006
+  ],
+  "pts": [
+   [
+    7.16,
+    2.6,
+    3.9
+   ],
+   [
+    7.16,
+    2.2,
+    1.0
+   ]
+  ],
+  "ui": {
+   "n": 3,
+   "kick": "Job 2 of 5",
+   "title": "Repair render cracks and repaint",
+   "size": 76,
+   "body": "Fill hairline cracks and repaint with an exterior system made for strong sun.",
+   "why": "Coatings go on best in mild weather.",
+   "labels": [
+    {
+     "text": "Hairline cracks",
+     "off": [
+      90,
+      -170
+     ]
+    },
+    {
+     "text": "Repaired and repainted",
+     "off": [
+      -60,
+      -260
+     ]
+    }
+   ]
+  }
+ },
+ "slide_04": {
+  "light": "golden",
+  "pos": [
+   10.9,
+   2.35,
+   2.3
+  ],
+  "tgt": [
+   7.16,
+   1.4,
+   -1.2
+  ],
+  "fov": 34,
+  "dof": [
+   4.9,
+   0.0003,
+   0.006
+  ],
+  "pts": [
+   [
+    7.22,
+    2.2,
+    -2.2
+   ],
+   [
+    7.22,
+    1.6,
+    0.0
+   ]
+  ],
+  "ui": {
+   "n": 4,
+   "kick": "Job 3 of 5",
+   "title": "Re-seal windows and doors",
+   "size": 76,
+   "body": "Sun hardens and shrinks sealant over the years. Gaps let in dust and hot air and make your AC work harder.",
+   "why": "Sealed openings keep summer heat out from day one.",
+   "labels": [
+    {
+     "text": "Old, shrunken sealant",
+     "off": [
+      -40,
+      -150
+     ]
+    },
+    {
+     "text": "Fresh sealant bead",
+     "off": [
+      90,
+      -110
+     ]
+    }
+   ]
+  }
+ },
+ "slide_05": {
+  "light": "midday",
+  "pos": [
+   -1.2,
+   9.0,
+   1.6
+  ],
+  "tgt": [
+   -2.4,
+   7.95,
+   -2.6
+  ],
+  "fov": 46,
+  "dof": [
+   4.3,
+   0.0003,
+   0.006
+  ],
+  "pts": [
+   [
+    -2.4,
+    8.18,
+    -2.37
+   ],
+   [
+    -3.6,
+    7.75,
+    -2.2
+   ]
+  ],
+  "ui": {
+   "n": 5,
+   "kick": "Job 4 of 5",
+   "title": "Service the AC before the rush",
+   "size": 76,
+   "body": "Clean the coils and filters and clear the condensate drains while technicians still have time.",
+   "why": "In summer, everyone calls at once.",
+   "labels": [
+    {
+     "text": "Fan and condenser coil",
+     "off": [
+      60,
+      -200
+     ]
+    },
+    {
+     "text": "Condensate line",
+     "off": [
+      60,
+      -110
+     ]
+    }
+   ]
+  }
+ },
+ "slide_06": {
+  "light": "sunset",
+  "pos": [
+   -4.2,
+   1.55,
+   13.6
+  ],
+  "tgt": [
+   -10.2,
+   1.6,
+   7.0
+  ],
+  "fov": 42,
+  "pts": [
+   [
+    -10.2,
+    3.0,
+    7.5
+   ],
+   [
+    -10.0,
+    0.7,
+    6.4
+   ]
+  ],
+  "ui": {
+   "n": 6,
+   "kick": "Job 5 of 5",
+   "title": "Plan shade and outdoor living",
+   "size": 76,
+   "body": "Pergolas, shade sails and garden works are best built while it's cool enough to work outside and enjoy the results.",
+   "why": "Be ready to use your outdoor space before the heat.",
+   "labels": [
+    {
+     "text": "Timber pergola",
+     "off": [
+      70,
+      -150
+     ]
+    },
+    {
+     "text": "Outdoor lounge",
+     "off": [
+      120,
+      -60
+     ]
+    }
+   ]
+  }
+ },
+ "slide_07": {
+  "light": "dusk",
+  "pos": [
+   8.6,
+   2.1,
+   17.4
+  ],
+  "tgt": [
+   -0.4,
+   3.6,
+   1.5
+  ],
+  "fov": 50,
+  "ui": {
+   "n": 7,
+   "kick": "Your turn",
+   "title": "Which job have you been <em>putting off?</em>",
+   "size": 80,
+   "body": "Tell us in the comments, and save this checklist for later.",
+   "extra": "<div id='follow'><svg width='30' height='30' viewBox='0 0 24 24' fill='none' stroke='#26bc33' stroke-width='3' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>Follow @palladianuae</div>"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#000;font-family:Inter,sans-serif;color:#fff}
+#c{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.gt{position:absolute;left:0;right:0;top:0;height:340px;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0))}
+.gb{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(0deg,rgba(6,10,14,.88) 0%,rgba(6,10,14,.6) 45%,rgba(6,10,14,0) 100%)}
+#hdr{position:absolute;top:56px;left:60px;display:flex;align-items:center;gap:16px}
+.tile{width:74px;height:74px;background:#fff;border-radius:16px;padding:7px;box-shadow:0 8px 24px rgba(0,0,0,.3)}.tile img{width:100%;height:100%;display:block}
+.wm{font:800 30px/1 Montserrat;text-shadow:0 2px 12px rgba(0,0,0,.4)}.wm small{display:block;font:500 18px Inter;opacity:.85;margin-top:6px}
+#cnt{position:absolute;top:74px;right:60px;font:600 26px Inter;text-shadow:0 2px 10px rgba(0,0,0,.4)}#cnt b{font-weight:800}
+#blk{position:absolute;left:60px;right:60px;bottom:96px}
+#kick{font:600 30px Inter;color:#8ff09a;margin-bottom:14px}
+#ttl{font:800 80px/1.02 Montserrat;letter-spacing:-1.5px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+#ttl em{font-style:normal;color:#8ff09a}
+#body{font:400 31px/1.45 Inter;color:rgba(255,255,255,.9);margin-top:22px;max-width:900px}
+#why{display:flex;gap:18px;align-items:baseline;margin-top:26px;padding-top:22px;border-top:1.5px solid rgba(255,255,255,.28);font:500 27px/1.4 Inter;color:rgba(255,255,255,.88)}
+#why b{color:#8ff09a;font-weight:700;white-space:nowrap}
+#dots{position:absolute;left:60px;bottom:48px;display:flex;gap:8px}#dots i{width:34px;height:5px;border-radius:4px;background:rgba(255,255,255,.35)}#dots i.on{background:#fff}
+#hand{position:absolute;right:60px;bottom:40px;font:600 24px Inter;opacity:.85}
+.co{position:absolute;left:0;top:0}
+.mk{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fff;box-shadow:0 0 0 7px rgba(255,255,255,.28),0 0 0 16px rgba(255,255,255,.12),0 4px 14px rgba(0,0,0,.4)}
+.ln{position:absolute;height:2px;background:rgba(255,255,255,.9);transform-origin:0 50%;box-shadow:0 1px 6px rgba(0,0,0,.4)}
+.lb{position:absolute;white-space:nowrap;padding:12px 20px;border-radius:14px;font:600 27px Inter;background:rgba(12,18,24,.5);backdrop-filter:blur(14px) saturate(140%);border:1.5px solid rgba(255,255,255,.35);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.lb span{color:#8ff09a}
+#swipe{position:absolute;right:60px;bottom:34px;display:flex;align-items:center;gap:14px;font:700 28px Inter}
+#swipe i{display:block;width:70px;height:2px;background:#fff;position:relative}#swipe i:after{content:"";position:absolute;right:-2px;top:-7px;width:14px;height:14px;border-right:2.5px solid #fff;border-top:2.5px solid #fff;transform:rotate(45deg)}
+#follow{display:inline-flex;align-items:center;gap:16px;margin-top:34px;background:#fff;color:#111a22;border-radius:100px;padding:22px 38px;font:800 34px Montserrat}
+#follow svg{flex:none}
+</style></head><body>
+<canvas id="c"></canvas><div class="gt"></div><div class="gb"></div>
+<div id="cos"></div>
+<div id="hdr"><div class="tile"><img src="logo.png"></div><div class="wm">Palladian<small>Contracting L.L.C.</small></div></div>
+<div id="cnt"></div>
+<div id="blk"><div id="kick"></div><div id="ttl"></div><div id="body"></div><div id="why"></div><div id="extra"></div></div>
+<div id="swipe" style="display:none">Swipe <i></i></div>
+<div id="dots"></div><div id="hand">@palladianuae</div>
+<script type="importmap">{"imports":{"three":"./package/build/three.module.js"}}</script>
+<script type="module">
+import './villa.js';
+const $=q=>document.querySelector(q);
+window.RENDER=function(s){
+  const pts=window.SHOT(s), u=s.ui;
+  $('#cnt').innerHTML=`<b>${String(u.n).padStart(2,'0')}</b> / 07`;
+  $('#kick').textContent=u.kick||''; $('#kick').style.display=u.kick?'block':'none';
+  $('#ttl').innerHTML=u.title; $('#ttl').style.fontSize=(u.size||80)+'px';
+  $('#body').innerHTML=u.body||''; $('#body').style.display=u.body?'block':'none';
+  $('#why').innerHTML=u.why?`<b>Why now</b><span>${u.why}</span>`:''; $('#why').style.display=u.why?'flex':'none';
+  $('#extra').innerHTML=u.extra||'';
+  $('#swipe').style.display=u.swipe?'flex':'none'; $('#hand').style.display=u.swipe?'none':'block'; $('#blk').style.right=u.swipe?'60px':'60px';
+  $('#dots').innerHTML=[...Array(7)].map((_,i)=>`<i class="${i+1===u.n?'on':''}"></i>`).join('');
+  const C=$('#cos'); C.innerHTML='';
+  (u.labels||[]).forEach((l,i)=>{const [x,y]=pts[i],[dx,dy]=l.off; const lx=x+dx, ly=y+dy;
+    const len=Math.hypot(dx,dy), ang=Math.atan2(dy,dx)*180/Math.PI;
+    C.insertAdjacentHTML('beforeend',`<div class="ln" style="left:${x}px;top:${y}px;width:${len}px;transform:rotate(${ang}deg)"></div><div class="mk" style="left:${x}px;top:${y}px"></div>`);
+    const el=document.createElement('div');el.className='lb';el.innerHTML=l.text;C.appendChild(el);
+    const w=el.offsetWidth,h=el.offsetHeight; el.style.left=(dx<0?lx-w:lx)+'px'; el.style.top=(ly-h/2)+'px';});
+  return pts;
+};
+window.READY=true;
+</script></body></html>
