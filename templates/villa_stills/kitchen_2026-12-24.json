@@ -1,0 +1,273 @@
+{
+ "kit_01": {
+  "mode": "kit",
+  "cut": true,
+  "light": "golden",
+  "pos": [
+   -4,
+   17,
+   15
+  ],
+  "tgt": [
+   2.4,
+   -3.2,
+   -2.8
+  ],
+  "fov": 40,
+  "pts": [
+   [
+    -0.2,
+    1.3,
+    -1.8
+   ],
+   [
+    4.8,
+    1.3,
+    -2.2
+   ]
+  ],
+  "ui": {
+   "n": 1,
+   "tot": 5,
+   "kick": "Quick quiz",
+   "title": "Why do so many villas have <em>two kitchens?</em>",
+   "size": 84,
+   "body": "Guess before you swipe. The answer is in the layout.",
+   "swipe": true,
+   "labels": [
+    {
+     "text": "Kitchen 1",
+     "off": [
+      -60,
+      -120
+     ]
+    },
+    {
+     "text": "Kitchen 2",
+     "off": [
+      40,
+      -150
+     ]
+    }
+   ]
+  }
+ },
+ "kit_02": {
+  "mode": "kit",
+  "light": "sunset",
+  "pos": [
+   -1.3,
+   2.05,
+   3.5
+  ],
+  "tgt": [
+   0.2,
+   0.95,
+   -4
+  ],
+  "fov": 60,
+  "pts": [
+   [
+    1.45,
+    1.28,
+    -1.3
+   ],
+   [
+    -0.2,
+    1.29,
+    -2.0
+   ],
+   [
+    2.05,
+    2.95,
+    -4.25
+   ]
+  ],
+  "ui": {
+   "n": 2,
+   "tot": 5,
+   "kick": "Kitchen 1",
+   "title": "The <em>show kitchen</em>",
+   "body": "Open to the living and dining area. Coffee, breakfast, light prep and serving guests.",
+   "whyLabel": "Built to",
+   "why": "Look good every day, with appliances hidden away.",
+   "labels": [
+    {
+     "text": "Quartz island",
+     "off": [
+      -20,
+      -200
+     ]
+    },
+    {
+     "text": "Induction hob",
+     "off": [
+      -80,
+      -120
+     ]
+    },
+    {
+     "text": "Tall units hide appliances",
+     "off": [
+      -60,
+      -110
+     ]
+    }
+   ]
+  }
+ },
+ "kit_03": {
+  "mode": "kit",
+  "light": "sunset",
+  "pos": [
+   3.05,
+   1.9,
+   0.55
+  ],
+  "tgt": [
+   6.4,
+   1.15,
+   -3.9
+  ],
+  "fov": 66,
+  "pts": [
+   [
+    6.35,
+    2.45,
+    -3.0
+   ],
+   [
+    5.6,
+    2.6,
+    -4.84
+   ],
+   [
+    5.8,
+    0.37,
+    -3.3
+   ]
+  ],
+  "ui": {
+   "n": 3,
+   "tot": 5,
+   "kick": "Kitchen 2",
+   "title": "The <em>closed kitchen</em>",
+   "body": "Behind a door: frying, grilling and big family meals. Smoke, heat and smells stay out of the living space.",
+   "whyLabel": "Built to",
+   "why": "Work hard and wash down easily.",
+   "labels": [
+    {
+     "text": "Hood ducted outside",
+     "off": [
+      60,
+      -140
+     ]
+    },
+    {
+     "text": "Full-height wall tiles",
+     "off": [
+      40,
+      -110
+     ]
+    },
+    {
+     "text": "Anti-slip floor tiles",
+     "off": [
+      -60,
+      -90
+     ]
+    }
+   ]
+  }
+ },
+ "kit_04": {
+  "mode": "kit",
+  "cut": true,
+  "light": "midday",
+  "pos": [
+   9.5,
+   9.5,
+   6.5
+  ],
+  "tgt": [
+   3.6,
+   -2.2,
+   -2.6
+  ],
+  "fov": 44,
+  "pts": [
+   [
+    2.68,
+    1.4,
+    -0.75
+   ],
+   [
+    6.4,
+    3.2,
+    -3.3
+   ],
+   [
+    6.85,
+    1.9,
+    -1.1
+   ]
+  ],
+  "ui": {
+   "n": 4,
+   "tot": 5,
+   "kick": "Planning both",
+   "title": "Get the link <em>right</em>",
+   "body": "Put the closed kitchen right next to the show kitchen with a door between them. Plan drainage, gas, power and the extract route at design stage.",
+   "whyLabel": "Bonus",
+   "why": "A side door to outside makes deliveries and bins easier.",
+   "labels": [
+    {
+     "text": "Door between the two",
+     "off": [
+      60,
+      -140
+     ]
+    },
+    {
+     "text": "Extract duct route",
+     "off": [
+      -60,
+      -90
+     ]
+    },
+    {
+     "text": "Window for fresh air",
+     "off": [
+      -40,
+      110
+     ]
+    }
+   ]
+  }
+ },
+ "kit_05": {
+  "mode": "kit",
+  "cut": true,
+  "light": "dusk",
+  "pos": [
+   9,
+   14,
+   14
+  ],
+  "tgt": [
+   0.8,
+   -3.4,
+   -2.2
+  ],
+  "fov": 40,
+  "ui": {
+   "n": 5,
+   "tot": 5,
+   "kick": "Did you guess right?",
+   "title": "One kitchen to show, <em>one to cook</em>",
+   "size": 78,
+   "body": "Tell us what you guessed in the comments \ud83d\udc47",
+   "extra": "<div id='follow'><svg width='34' height='34' viewBox='0 0 24 24' fill='none' stroke='#111a22' stroke-width='2.4' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>Follow @palladianuae</div>"
+  }
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "pool_01": {
+  "mode": "pool",
+  "light": "golden",
+  "tint": "#eef0f2",
+  "pos": [
+   9.8,
+   5.8,
+   32.5
+  ],
+  "tgt": [
+   9.8,
+   -3.2,
+   8.6
+  ],
+  "fov": 40,
+  "ui": {
+   "n": 1,
+   "tot": 6,
+   "kick": "A villa pool, cut open",
+   "title": "What's hiding <em>under your pool?</em>",
+   "size": 86,
+   "body": "Most of what makes a pool work sits under the water and the deck. Swipe through the cutaway.",
+   "swipe": true
+  }
+ },
+ "pool_02": {
+  "mode": "pool",
+  "light": "golden",
+  "tint": "#eef0f2",
+  "pos": [
+   1.2,
+   0.4,
+   16.2
+  ],
+  "tgt": [
+   5.4,
+   -3.6,
+   9.6
+  ],
+  "fov": 46,
+  "pts": [
+   [
+    3.25,
+    -0.9,
+    11.6
+   ],
+   [
+    5.0,
+    -1.94,
+    11.6
+   ],
+   [
+    4.2,
+    -2.07,
+    11.6
+   ]
+  ],
+  "ui": {
+   "n": 2,
+   "tot": 6,
+   "kick": "1. The structure",
+   "title": "A reinforced <em>concrete shell</em>",
+   "body": "Floor and walls work as one reinforced concrete box, cast on blinding over a compacted base.",
+   "whyLabel": "Good to know",
+   "why": "The shell holds the water. Everything else is a finish.",
+   "labels": [
+    {
+     "text": "Reinforced concrete shell",
+     "off": [
+      60,
+      -170
+     ]
+    },
+    {
+     "text": "Blinding concrete",
+     "off": [
+      70,
+      -100
+     ]
+    },
+    {
+     "text": "Compacted base",
+     "off": [
+      -60,
+      90
+     ]
+    }
+   ]
+  }
+ },
+ "pool_03": {
+  "mode": "pool",
+  "light": "midday",
+  "tint": "#eef0f2",
+  "pos": [
+   5.0,
+   -1.25,
+   14.6
+  ],
+  "tgt": [
+   4.75,
+   -1.85,
+   11.6
+  ],
+  "fov": 30,
+  "pts": [
+   [
+    5.1,
+    -1.58,
+    11.6
+   ],
+   [
+    4.75,
+    -1.545,
+    11.6
+   ],
+   [
+    4.4,
+    -1.515,
+    11.6
+   ]
+  ],
+  "ui": {
+   "n": 3,
+   "tot": 6,
+   "kick": "2. The layers",
+   "title": "Waterproofing goes on <em>before the tiles</em>",
+   "size": 76,
+   "body": "Tiles and grout don't stop water. A waterproofing layer seals the concrete first, then adhesive, then the mosaic.",
+   "labels": [
+    {
+     "text": "Waterproofing layer",
+     "off": [
+      -70,
+      370
+     ]
+    },
+    {
+     "text": "Tile adhesive",
+     "off": [
+      40,
+      230
+     ]
+    },
+    {
+     "text": "Glass mosaic tiles",
+     "off": [
+      40,
+      130
+     ]
+    }
+   ]
+  }
+ },
+ "pool_04": {
+  "mode": "pool",
+  "light": "midday",
+  "tint": "#eef0f2",
+  "pos": [
+   7.2,
+   2.2,
+   18.6
+  ],
+  "tgt": [
+   7.4,
+   -2.6,
+   9.6
+  ],
+  "fov": 50,
+  "pts": [
+   [
+    5.2,
+    -0.05,
+    9.6
+   ],
+   [
+    8,
+    -1.49,
+    10.7
+   ],
+   [
+    9.4,
+    -0.55,
+    9.81
+   ]
+  ],
+  "ui": {
+   "n": 4,
+   "tot": 6,
+   "kick": "3. The water loop",
+   "title": "Out, filtered, <em>back in</em>",
+   "body": "The skimmer pulls water off the surface, the main drain draws from the floor, and return jets push clean water back.",
+   "whyLabel": "Why it matters",
+   "why": "Good circulation keeps the whole pool clean, not just the middle.",
+   "labels": [
+    {
+     "text": "Skimmer",
+     "off": [
+      40,
+      -120
+     ]
+    },
+    {
+     "text": "Main drain",
+     "off": [
+      -90,
+      -100
+     ]
+    },
+    {
+     "text": "Return jet",
+     "off": [
+      60,
+      -150
+     ]
+    }
+   ]
+  }
+ },
+ "pool_05": {
+  "mode": "pool",
+  "light": "golden",
+  "tint": "#eef0f2",
+  "pos": [
+   11.4,
+   1.3,
+   18.0
+  ],
+  "tgt": [
+   14.6,
+   -3.2,
+   9.4
+  ],
+  "fov": 46,
+  "pts": [
+   [
+    14.2,
+    -1.4,
+    10.3
+   ],
+   [
+    15.4,
+    -2.15,
+    10.6
+   ],
+   [
+    12.9,
+    -1.98,
+    11.6
+   ]
+  ],
+  "ui": {
+   "n": 5,
+   "tot": 6,
+   "kick": "4. The plant room",
+   "title": "The pool's <em>engine room</em>",
+   "body": "A pump pushes the water through a filter and back to the pool. In the UAE, many pools also add a chiller for the summer months.",
+   "whyLabel": "Plan for",
+   "why": "Space, ventilation and easy access for servicing.",
+   "labels": [
+    {
+     "text": "Sand filter",
+     "off": [
+      130,
+      -130
+     ]
+    },
+    {
+     "text": "Pump",
+     "off": [
+      90,
+      -60
+     ]
+    },
+    {
+     "text": "Pipes from the pool",
+     "off": [
+      -30,
+      -250
+     ]
+    }
+   ]
+  }
+ },
+ "pool_06": {
+  "mode": "pool",
+  "light": "dusk",
+  "overflow": true,
+  "tint": "#eef0f2",
+  "pos": [
+   -0.5,
+   4.2,
+   28.5
+  ],
+  "tgt": [
+   7.2,
+   -3.6,
+   8.4
+  ],
+  "fov": 44,
+  "pts": [
+   [
+    9.5,
+    0.04,
+    9.55
+   ],
+   [
+    1.55,
+    -1.35,
+    11.6
+   ]
+  ],
+  "ui": {
+   "n": 6,
+   "tot": 6,
+   "kick": "Skimmer or overflow?",
+   "title": "Which edge would <em>you pick?</em>",
+   "size": 80,
+   "body": "Skimmer: water sits just below the edge, simpler and lower cost. Overflow: water level with the edge, spilling into a channel and a balance tank. Seamless look, more upkeep.",
+   "extra": "<div id='follow'><svg width='34' height='34' viewBox='0 0 24 24' fill='none' stroke='#111a22' stroke-width='2.4' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>Comment skimmer or overflow</div>",
+   "labels": [
+    {
+     "text": "Overflow channel",
+     "off": [
+      -60,
+      -110
+     ]
+    },
+    {
+     "text": "Balance tank",
+     "off": [
+      40,
+      -140
+     ]
+    }
+   ]
+  }
+ }
+}
