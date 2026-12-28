@@ -1,0 +1,325 @@
+{
+ "bath_01": {
+  "mode": "bath",
+  "stage": "hero",
+  "light": {
+   "elev": 22,
+   "azim": 220,
+   "sky": 0.06
+  },
+  "pos": [
+   8.858400000000003,
+   5.6552,
+   9.667200000000001
+  ],
+  "tgt": [
+   1.5,
+   -1.3,
+   1.2
+  ],
+  "fov": 34,
+  "ui": {
+   "n": 1,
+   "tot": 6,
+   "kick": "A villa bathroom, cut open",
+   "title": "What really keeps a <em>bathroom dry?</em>",
+   "size": 84,
+   "body": "It isn't the tiles. Swipe through the layers under a villa shower.",
+   "swipe": true
+  }
+ },
+ "bath_02": {
+  "mode": "bath",
+  "stage": "falls",
+  "light": {
+   "elev": 22,
+   "azim": 220,
+   "sky": 0.06
+  },
+  "pos": [
+   4.51,
+   3.03,
+   5.61
+  ],
+  "tgt": [
+   1.15,
+   -1.8,
+   1.2
+  ],
+  "fov": 42,
+  "pts": [
+   [
+    2.6,
+    0.06,
+    2.6
+   ],
+   [
+    0.8,
+    0.03,
+    0.8
+   ],
+   [
+    3.0,
+    -0.11,
+    2.6
+   ]
+  ],
+  "ui": {
+   "n": 2,
+   "tot": 6,
+   "kick": "Under the tiles",
+   "title": "The floor slopes <em>to the drain</em>",
+   "body": "The screed is laid to falls, so every drop runs to the drain instead of sitting in a corner.",
+   "whyLabel": "Good to know",
+   "why": "A flat floor ponds water. A gentle fall keeps the shower drying fast.",
+   "labels": [
+    {
+     "text": "Screed laid to falls",
+     "off": [
+      -90,
+      -120
+     ]
+    },
+    {
+     "text": "Floor drain",
+     "off": [
+      70,
+      90
+     ]
+    },
+    {
+     "text": "Concrete slab",
+     "off": [
+      20,
+      -110
+     ]
+    }
+   ]
+  }
+ },
+ "bath_03": {
+  "mode": "bath",
+  "stage": "membrane",
+  "light": {
+   "elev": 22,
+   "azim": 220,
+   "sky": 0.06
+  },
+  "pos": [
+   7.26,
+   5.22,
+   7.72
+  ],
+  "tgt": [
+   1.8,
+   -0.1,
+   1.0
+  ],
+  "fov": 30,
+  "pts": [
+   [
+    2.2,
+    0.08,
+    1.7
+   ],
+   [
+    0.004,
+    1.5,
+    1.2
+   ],
+   [
+    2.6,
+    0.22,
+    0.008
+   ]
+  ],
+  "ui": {
+   "n": 3,
+   "tot": 6,
+   "kick": "The layer that matters",
+   "title": "A waterproofing <em>membrane</em>",
+   "body": "It covers the whole floor, turns up the walls and goes full height behind the shower.",
+   "whyLabel": "Good to know",
+   "why": "Tiles are the finish. The membrane is what keeps the water in.",
+   "labels": [
+    {
+     "text": "Membrane on the floor",
+     "off": [
+      80,
+      -60
+     ]
+    },
+    {
+     "text": "Full height in the shower",
+     "off": [
+      60,
+      60
+     ]
+    },
+    {
+     "text": "Turned up the walls",
+     "off": [
+      -40,
+      -120
+     ]
+    }
+   ]
+  }
+ },
+ "bath_04": {
+  "mode": "bath",
+  "stage": "membrane",
+  "light": {
+   "elev": 42,
+   "azim": 200,
+   "sky": 0.05
+  },
+  "pos": [
+   3.71,
+   2.35,
+   4.13
+  ],
+  "tgt": [
+   0.95,
+   0.1,
+   0.5
+  ],
+  "fov": 34,
+  "pts": [
+   [
+    1.3,
+    0.09,
+    0.012
+   ],
+   [
+    0.8,
+    1.05,
+    0.015
+   ],
+   [
+    0.97,
+    0.04,
+    0.8
+   ]
+  ],
+  "ui": {
+   "n": 4,
+   "tot": 6,
+   "kick": "The weak spots",
+   "title": "Corners, pipes <em>and the drain</em>",
+   "body": "Most leaks start where two surfaces meet or something passes through, so these get extra care.",
+   "whyLabel": "Ask",
+   "why": "How are the corners, pipes and drain sealed before tiling?",
+   "labels": [
+    {
+     "text": "Reinforcing tape in the corners",
+     "off": [
+      -60,
+      -100
+     ]
+    },
+    {
+     "text": "Sealed collar round each pipe",
+     "off": [
+      -60,
+      70
+     ]
+    },
+    {
+     "text": "Drain flange sealed to the membrane",
+     "off": [
+      40,
+      -70
+     ]
+    }
+   ]
+  }
+ },
+ "bath_05": {
+  "mode": "bath",
+  "stage": "flood",
+  "light": {
+   "elev": 40,
+   "azim": 200,
+   "sky": 0.05
+  },
+  "pos": [
+   7.26,
+   5.22,
+   7.72
+  ],
+  "tgt": [
+   1.8,
+   -0.1,
+   1.0
+  ],
+  "fov": 30,
+  "pts": [
+   [
+    1.2,
+    0.1,
+    1.3
+   ],
+   [
+    3.15,
+    0.13,
+    0.7
+   ]
+  ],
+  "ui": {
+   "n": 5,
+   "tot": 6,
+   "kick": "Before a single tile",
+   "title": "Flood test <em>the floor</em>",
+   "body": "The drain is plugged and the floor is filled with water, held for at least 24 hours, then checked for leaks.",
+   "whyLabel": "Why",
+   "why": "Fixing a membrane now is simple. After tiling, it means breaking tiles.",
+   "labels": [
+    {
+     "text": "Water held on the membrane",
+     "off": [
+      60,
+      -150
+     ]
+    },
+    {
+     "text": "Temporary dam at the door",
+     "off": [
+      -40,
+      -130
+     ]
+    }
+   ]
+  }
+ },
+ "bath_06": {
+  "mode": "bath",
+  "stage": "done",
+  "light": {
+   "elev": 24,
+   "azim": 215,
+   "sky": 0.06
+  },
+  "bl": 4,
+  "pos": [
+   8.858400000000003,
+   5.6552,
+   9.667200000000001
+  ],
+  "tgt": [
+   1.5,
+   -1.3,
+   1.2
+  ],
+  "fov": 34,
+  "ui": {
+   "n": 6,
+   "tot": 6,
+   "kick": "Then, and only then",
+   "title": "The tiles <em>go on last</em>",
+   "size": 80,
+   "body": "Save this for your next bathroom, and send it to whoever is building it.",
+   "extra": "<div id='follow'><svg width='34' height='34' viewBox='0 0 24 24' fill='none' stroke='#111a22' stroke-width='2.4' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>Follow @palladianuae</div>"
+  }
+ }
+}

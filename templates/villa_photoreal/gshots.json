@@ -1,0 +1,344 @@
+{
+ "garden_01": {
+  "mode": "garden",
+  "stage": "after",
+  "light": {
+   "elev": 24,
+   "azim": 230,
+   "sky": 0.06
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   -6,
+   24,
+   30
+  ],
+  "tgt": [
+   -1.5,
+   -6,
+   11
+  ],
+  "fov": 50,
+  "ui": {
+   "n": 1,
+   "tot": 6,
+   "kick": "A villa garden, start to finish",
+   "title": "From bare sand to a garden that <em>handles the heat</em>",
+   "size": 76,
+   "body": "What goes in, and in what order. Swipe through.",
+   "swipe": true
+  }
+ },
+ "garden_02": {
+  "mode": "garden",
+  "stage": "before",
+  "light": {
+   "elev": 32,
+   "azim": 140,
+   "sky": 0.06
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   -6,
+   24,
+   30
+  ],
+  "tgt": [
+   -1.5,
+   -6,
+   11
+  ],
+  "fov": 50,
+  "pts": [
+   [
+    -5,
+    0.02,
+    7.6
+   ],
+   [
+    4,
+    0.02,
+    6.5
+   ]
+  ],
+  "ui": {
+   "n": 2,
+   "tot": 6,
+   "kick": "Before",
+   "title": "Set the levels <em>first</em>",
+   "body": "The ground is shaped to fall away from the villa, so irrigation and rain water never sit against the walls.",
+   "whyLabel": "Good to know",
+   "why": "Levels are cheap to fix on bare sand and costly once paving is down.",
+   "labels": [
+    {
+     "text": "Ground falls away from the walls",
+     "off": [
+      40,
+      90
+     ]
+    },
+    {
+     "text": "Away from the house, all round",
+     "off": [
+      -40,
+      -100
+     ]
+    }
+   ]
+  }
+ },
+ "garden_03": {
+  "mode": "garden",
+  "stage": "irrig",
+  "light": {
+   "elev": 58,
+   "azim": 200,
+   "sky": 0.05
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   -7.62,
+   6.87,
+   15.74
+  ],
+  "tgt": [
+   -0.88,
+   -0.9,
+   11.85
+  ],
+  "fov": 40,
+  "pts": [
+   [
+    -1.6,
+    0.07,
+    9.6
+   ],
+   [
+    3.6,
+    0.05,
+    12.45
+   ],
+   [
+    -1.65,
+    0.17,
+    13.5
+   ]
+  ],
+  "ui": {
+   "n": 3,
+   "tot": 6,
+   "kick": "Hidden in the ground",
+   "title": "Water goes <em>to the roots</em>",
+   "body": "Drip lines feed each plant directly, so far less water is lost to the sun and wind.",
+   "whyLabel": "Plan ahead",
+   "why": "Lay sleeves under the paving now for future pipes and garden lighting cables.",
+   "labels": [
+    {
+     "text": "Drip line to every plant",
+     "off": [
+      60,
+      -120
+     ]
+    },
+    {
+     "text": "Sleeves under the paving",
+     "off": [
+      -60,
+      90
+     ]
+    },
+    {
+     "text": "Valve box",
+     "off": [
+      -60,
+      -90
+     ]
+    }
+   ]
+  }
+ },
+ "garden_04": {
+  "mode": "garden",
+  "stage": "after",
+  "light": {
+   "elev": 24,
+   "azim": 230,
+   "sky": 0.06
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   1.9,
+   3.01,
+   13.4
+  ],
+  "tgt": [
+   -10.9,
+   0.75,
+   13.4
+  ],
+  "fov": 44,
+  "pts": [
+   [
+    -9.2,
+    4.0,
+    12.0
+   ],
+   [
+    -13.5,
+    1.2,
+    17.2
+   ],
+   [
+    -15.6,
+    0.04,
+    13.2
+   ]
+  ],
+  "ui": {
+   "n": 4,
+   "tot": 6,
+   "kick": "Chosen for the climate",
+   "title": "Plants that <em>like the heat</em>",
+   "body": "Ghaf and bougainvillea handle UAE summers on far less water than a thirsty lawn, and date palms are made for the heat.",
+   "whyLabel": "Good to know",
+   "why": "Mulch over the soil keeps roots cooler and slows evaporation.",
+   "labels": [
+    {
+     "text": "Ghaf, the UAE's national tree",
+     "off": [
+      -60,
+      80
+     ]
+    },
+    {
+     "text": "Bougainvillea on the wall",
+     "off": [
+      60,
+      -110
+     ]
+    },
+    {
+     "text": "Mulch on every bed",
+     "off": [
+      60,
+      90
+     ]
+    }
+   ]
+  }
+ },
+ "garden_05": {
+  "mode": "garden",
+  "stage": "after",
+  "light": {
+   "elev": -3,
+   "azim": 240,
+   "sky": 0.6,
+   "night": 1,
+   "exp": 0.8
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   -5.89,
+   1.85,
+   15.67
+  ],
+  "tgt": [
+   7.69,
+   -0.58,
+   13.28
+  ],
+  "fov": 40,
+  "pts": [
+   [
+    2.0,
+    0.07,
+    13.0
+   ],
+   [
+    4.85,
+    0.55,
+    14.0
+   ],
+   [
+    11.4,
+    3.0,
+    15.6
+   ],
+   [
+    12.5,
+    0.05,
+    10.5
+   ]
+  ],
+  "ui": {
+   "n": 5,
+   "tot": 6,
+   "kick": "Made for the evenings",
+   "title": "Light paving, <em>soft light</em>",
+   "body": "Pale paving stays cooler underfoot, and low lights keep the path safe without glare.",
+   "labels": [
+    {
+     "text": "Light paving",
+     "off": [
+      60,
+      -60
+     ]
+    },
+    {
+     "text": "Low path bollards",
+     "off": [
+      60,
+      -90
+     ]
+    },
+    {
+     "text": "Uplights on the palms",
+     "off": [
+      -60,
+      70
+     ]
+    },
+    {
+     "text": "Gravel instead of lawn",
+     "off": [
+      40,
+      -150
+     ]
+    }
+   ]
+  }
+ },
+ "garden_06": {
+  "mode": "garden",
+  "stage": "after",
+  "light": {
+   "elev": -3,
+   "azim": 240,
+   "sky": 0.6,
+   "night": 1,
+   "exp": 0.8
+  },
+  "tint": "#f3ebde",
+  "pos": [
+   -6,
+   24,
+   30
+  ],
+  "tgt": [
+   -1.5,
+   -6,
+   11
+  ],
+  "fov": 50,
+  "ui": {
+   "n": 6,
+   "tot": 6,
+   "kick": "Your vote",
+   "title": "Real grass or <em>artificial turf?</em>",
+   "size": 80,
+   "body": "Vote in the comments: \ud83c\udf31 for real grass, \ud83d\udfe9 for artificial.",
+   "extra": "<div id='follow'><svg width='34' height='34' viewBox='0 0 24 24' fill='none' stroke='#111a22' stroke-width='2.4' stroke-linecap='round'><path d='M12 5v14M5 12h14'/></svg>Follow @palladianuae</div>"
+  }
+ }
+}
