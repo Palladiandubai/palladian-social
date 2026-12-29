@@ -15,12 +15,20 @@ Before planning new posts, read this whole file. See "No-repeat rules" in brand/
 | 2026-12-16 | ON HOLD in Buffer drafts: owner disliked the 3D reel (too computer-made, boring story, voice/sound) | Villa going up, empty plot to keys | the physical build on site (excavation, steel, concrete, blockwork, scaffold, render, glazing) | either/or: build new or extend |
 | 2026-12-17 (moved from 18th) | Carousel 5, premium 3D renders incl. interior (v2; flat version moved to Buffer drafts) | Fit-out vs renovation vs extension | definitions with everyday examples of each | tag a friend |
 
+| 2026-12-29 / 2026-12-31 | NOT POSTED, week skipped by owner | Bathroom waterproofing cutaway; garden from bare sand (3D renders, three.js then Blender Cycles; files in 2026-12-29/ and 2026-12-31/) | none published, so these messages are still unused | none |
+
 ## Messages now OVERUSED (do not use again before 2027-01-31)
 - Compare itemised quotes / BOQ / don't pick the cheapest quote (used 4 times)
 - Get approvals and NOCs before work starts (used 5 times)
 - Fix the scope / avoid variations (used 4 times)
 - "Comment the number" as the engagement prompt (used 4 times)
 - Numbered "stages of a project" lists (used twice)
+
+## Owner feedback, 2026-12-28 (both 3D versions of the week of 2026-12-29 rejected)
+- The renders still look computer-made, even the photoreal Blender Cycles version.
+- Bathroom waterproofing and garden landscaping did not interest him as topics.
+- He disliked the text and layout: the dark bottom text panel, the callout labels and the amount of text.
+- He chose to skip the week instead of sending real photos. Ask before the next week's posts what content and look he wants.
 
 ## Unused topic ideas (backlog)
 - Removing a wall: load-bearing or not (made as a drawing reel on 2026-12-16 but replaced; good as 3D)

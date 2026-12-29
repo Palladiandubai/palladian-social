@@ -44,6 +44,11 @@ If the install fails, write the script, finish the reel with subtitles and sound
 - In the approval message to the owner, include a short "Repeat check" line per post saying which earlier posts are closest and why this one is different.
 - After scheduling, log each post's key messages and prompt type in POSTS.md, and move any message used 3+ times to the overused list.
 
+## Owner feedback 2026-12-28 (read before planning)
+- 3D renders, both three.js and Blender Cycles, were rejected as computer-made. Do not repeat the cutaway or callout-label render carousels without a new direction from the owner.
+- He also rejected the editorial layout: big title, body and "Good to know" over a dark bottom gradient, plus callout labels. Propose a new layout before using it again.
+- Prefer real project photos or footage from the owner. Ask for them early in the week.
+
 ## Hard rules (from the owner)
 - NO all-caps labels, NO letter-spaced/tracked caps, NO small pill badges with a dot in front. Use normal sentence case everywhere.
 - Nothing that looks generic or templated. It must look premium and designed.
